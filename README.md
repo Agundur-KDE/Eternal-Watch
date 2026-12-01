@@ -9,6 +9,8 @@
 </p>
 
 <p align="center">
+  <a href="https://play.google.com/store/apps/details?id=de.agundur.eternalwatch"><strong>Get it on Google Play</strong></a>
+  &nbsp; · &nbsp;
   <a href="https://github.com/Agundur-KDE/Eternal-Watch/releases"><strong>📥 Download the alpha</strong></a>
   &nbsp; · &nbsp;
   <a href="https://eternal-lands.agundur.de/">🌍 Quest &amp; daily guides</a>
@@ -33,8 +35,9 @@
 
 ## 🎮 Get started
 
-Download the **APK** from [Releases](https://github.com/Agundur-KDE/Eternal-Watch/releases)
-and install it on **Android 8+**. Choose your Special Days in **Alerts & settings**;
+Install Eternal Watch on **Android 8+** from [Google Play](https://play.google.com/store/apps/details?id=de.agundur.eternalwatch)
+or download the **APK** from [GitHub Releases](https://github.com/Agundur-KDE/Eternal-Watch/releases).
+Choose your Special Days in **Alerts & settings**;
 turn on background monitoring if you want alerts while the app is closed.
 
 📶 **Unmetered connections by default.** Mobile data and metered hotspots require
